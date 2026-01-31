@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Filter</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f4f4f9;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      max-width: 500px;
+    }
+
+    .badge {
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+
+    .react {
+      background: #e3f2fd;
+      color: #1976d2;
+    }
+
+    .html {
+      background: #fff3e0;
+      color: #e65100;
+    }
+
+    .js {
+      background: #fffde7;
+      color: #fbc02d;
+    }
+
+    .difficulty {
+      color: #666;
+      font-size: 14px;
+      margin-left: 10px;
+    }
+
+    .options {
+      margin: 15px 0;
+    }
+
+    .option {
+      display: block;
+      margin: 5px 0;
+      padding: 5px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .answer {
+      display: none;
+      margin-top: 15px;
+      padding: 10px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      border-radius: 6px;
+    }
+
+    .btn-hint {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 24px;
+      padding: 0;
+      transition: transform 0.2s;
+    }
+
+    .btn-hint:hover {
+      transform: scale(1.2);
+    }
+
+    #quiz-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    #tabs {
+      margin-bottom: 20px;
+      display: flex;
+      gap: 10px;
+
+      button {
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        border-radius: 8px;
+        background: #fff;
+        font-weight: bold;
+        transition: all 0.3s;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      button:hover {
+        background: #e0e0e0;
+      }
+
+      button.active {
+        background: #007bff;
+        color: white;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="tabs">
+    <button class="active">all</button>
+    <button>javascript</button>
+    <button>HTML</button>
+    <button>React</button>
+  </div>
+
+  <div id="quiz-container"></div>
+
+  <script src="./index.js"></script>
+
+</body>
+
+</html>
